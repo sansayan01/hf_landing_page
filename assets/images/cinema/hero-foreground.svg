@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">Foreground meadow flowers</title>
+  <desc id="desc">Dark grass and colourful wildflowers framing the foreground of a hopeful landscape.</desc>
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a5a54"/>
+      <stop offset="1" stop-color="#032f2c"/>
+    </linearGradient>
+    <filter id="grassShadow" x="-30%" y="-50%" width="160%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#021f1d" flood-opacity=".5"/></filter>
+    <filter id="bokeh" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <path d="M-80 942c190-66 382-72 568-22 134 36 248 30 362-8 164-54 330-28 790 74v114H-80V942Z" fill="url(#grass)" filter="url(#grassShadow)"/>
+  <g fill="#043c38">
+    <path d="M130 968c-38-32-48-80-8-114 17 38 28 76 8 114Z"/>
+    <path d="M154 966c-10-50 20-92 66-96 3 47-19 85-66 96Z"/>
+    <path d="M370 978c-32-26-40-66-6-94 15 31 24 62 6 94Z"/>
+    <path d="M392 978c-7-40 18-74 54-76 2 38-16 67-54 76Z"/>
+    <path d="M1230 962c-34-28-42-70-6-98 15 32 24 66 6 98Z"/>
+    <path d="M1252 962c-6-42 19-77 56-78 2 40-18 70-56 78Z"/>
+    <path d="M1450 948c-28-24-34-60-4-84 13 27 20 56 4 84Z"/>
+    <path d="M1470 948c-4-36 17-66 48-68 2 34-16 60-48 68Z"/>
+  </g>
+  <g>
+    <g transform="translate(240 918)">
+      <path d="M0 66V20" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 20C-26 12-32-8-18-22 0-38 14-27 0 20Z" fill="#fbbf24"/>
+      <path d="M0 20C26 12 32-8 18-22 0-38-14-27 0 20Z" fill="#ffd35e"/>
+      <circle cx="0" cy="20" r="7" fill="#a85e12"/>
+    </g>
+    <g transform="translate(1390 928) scale(1.05)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#f76f83"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#ff9caa"/>
+      <circle cx="0" cy="16" r="7" fill="#8f3247"/>
+    </g>
+    <g transform="translate(520 964) scale(.8)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#fff8ef"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#fff1c7"/>
+      <circle cx="0" cy="16" r="7" fill="#fbbf24"/>
+    </g>
+    <g transform="translate(1080 960) scale(.75)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#fbbf24"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#ffd35e"/>
+      <circle cx="0" cy="16" r="7" fill="#a85e12"/>
+    </g>
+  </g>
+  <g filter="url(#bokeh)" opacity=".8">
+    <circle cx="740" cy="870" r="6" fill="#fbbf24"/>
+    <circle cx="920" cy="920" r="5" fill="#fff8ef"/>
+    <circle cx="1180" cy="850" r="7" fill="#f76f83"/>
+    <circle cx="360" cy="880" r="5" fill="#fff1c7"/>
+  </g>
+</svg>

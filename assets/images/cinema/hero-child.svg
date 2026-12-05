@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">A child standing on a hill</title>
+  <desc id="desc">A child seen from behind in a coral shirt, one hand raised to fly a kite.</desc>
+  <defs>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f2c7a5"/>
+      <stop offset=".65" stop-color="#d39270"/>
+      <stop offset="1" stop-color="#ad6e52"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9eac"/>
+      <stop offset="1" stop-color="#d94f68"/>
+    </linearGradient>
+    <linearGradient id="shorts" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#255a75"/>
+      <stop offset="1" stop-color="#0c2e43"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4033"/>
+      <stop offset="1" stop-color="#211611"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfa"/>
+      <stop offset="1" stop-color="#e7d4bf"/>
+    </linearGradient>
+    <filter id="childShadow" x="-80%" y="-60%" width="260%" height="240%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#032f2c" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="1090" cy="872" rx="112" ry="22" fill="#032f2c" opacity=".38"/>
+  <g filter="url(#childShadow)">
+    <path d="M1056 752v90" stroke="url(#skin)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M1120 752v90" stroke="url(#skin)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M1034 836c16-7 34-5 48 5 9 7 6 19-5 22-16 4-36 3-50-3-10-4-8-18 8-24Z" fill="url(#shoe)"/>
+    <path d="M1124 836c15-8 32-8 46-2 11 5 11 17 2 22-11 4-28 5-42 2-11-2-12-15-6-22Z" fill="url(#shoe)"/>
+    <path d="M1032 690h110v70c0 19-15 32-34 32h-42c-19 0-34-13-34-32v-70Z" fill="url(#shorts)"/>
+    <path d="M1056 752h26l-2 22h-24zM1118 752h26l2 22h-26z" fill="#0a364e" opacity=".55"/>
+    <path d="M1028 588c0-28 23-50 51-50h14c28 0 51 22 51 50v103c0 17-13 30-30 30h-56c-17 0-30-13-30-30V588Z" fill="url(#shirt)"/>
+    <path d="M1050 570c22 12 50 15 76 8" fill="none" stroke="#fff8ef" stroke-width="5" stroke-linecap="round" opacity=".25"/>
+    <path d="M1048 646c20 10 44 10 66 0" fill="none" stroke="#b83c55" stroke-width="5" stroke-linecap="round" opacity=".42"/>
+    <path d="M1042 610c-22 24-34 48-38 76" fill="none" stroke="url(#shirt)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="1002" cy="700" r="16" fill="#b6785c"/>
+    <path d="M1132 608c18-22 36-42 54-60" fill="none" stroke="url(#shirt)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="1190" cy="544" r="16" fill="#b6785c"/>
+    <rect x="1066" y="532" width="36" height="44" rx="17" fill="#b6785c"/>
+    <ellipse cx="1086" cy="510" rx="54" ry="58" fill="url(#hair)"/>
+    <path d="M1034 516c-5-44 23-72 54-72 33 0 58 27 54 72-17-16-36-24-55-24-18 0-36 8-53 24Z" fill="#3b2a22" opacity=".8"/>
+    <circle cx="1128" cy="470" r="20" fill="#2a1c16"/>
+    <path d="M1042 486c17-18 41-25 65-19" fill="none" stroke="#6b4b39" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    <path d="M1046 546c15 10 31 14 48 12" fill="none" stroke="#8f4f3c" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+  </g>
+</svg>

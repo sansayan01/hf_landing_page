@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" width="1000" height="1200" role="img" aria-labelledby="title desc">
+  <title id="title">A sunrise over layered hills</title>
+  <desc id="desc">Background layer of a hopeful sunrise scene with a glowing sun, soft clouds, birds and distant teal hills.</desc>
+  <defs>
+    <linearGradient id="bg-sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#083f3b"/>
+      <stop offset=".26" stop-color="#12675f"/>
+      <stop offset=".52" stop-color="#3d9b8c"/>
+      <stop offset=".7" stop-color="#eeb36a"/>
+      <stop offset=".84" stop-color="#ffdfba"/>
+      <stop offset="1" stop-color="#fff1dc"/>
+    </linearGradient>
+    <radialGradient id="bg-sun-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fff9d8" stop-opacity=".98"/>
+      <stop offset=".28" stop-color="#ffe7a0" stop-opacity=".8"/>
+      <stop offset=".62" stop-color="#f7bd55" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#f7bd55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg-hill-far" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5cb9a9"/>
+      <stop offset="1" stop-color="#2c8a7e"/>
+    </linearGradient>
+    <linearGradient id="bg-hill-mid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b8c7f"/>
+      <stop offset="1" stop-color="#0b5f58"/>
+    </linearGradient>
+    <filter id="bg-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="bg-soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="bg-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .035"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1200" fill="url(#bg-sky)"/>
+
+  <circle cx="724" cy="352" r="300" fill="url(#bg-sun-glow)"/>
+  <circle cx="724" cy="352" r="132" fill="#ffe8a0"/>
+  <circle cx="724" cy="352" r="108" fill="#fff6cf"/>
+
+  <g fill="#fff4e2" opacity=".38" filter="url(#bg-blur)">
+    <ellipse cx="188" cy="318" rx="178" ry="46"/>
+    <ellipse cx="286" cy="284" rx="118" ry="34"/>
+    <ellipse cx="846" cy="530" rx="190" ry="42" opacity=".8"/>
+    <ellipse cx="122" cy="610" rx="160" ry="36" opacity=".55"/>
+    <ellipse cx="666" cy="676" rx="220" ry="40" opacity=".55"/>
+  </g>
+
+  <g fill="none" stroke="#fff8e8" stroke-linecap="round" opacity=".58">
+    <path d="M236 200c9-9 18-9 27 0M263 200c9-9 18-9 27 0" stroke-width="3.2"/>
+    <path d="M318 254c7-7 14-7 21 0M339 254c7-7 14-7 21 0" stroke-width="2.6" opacity=".8"/>
+    <path d="M850 232c6-6 12-6 18 0M868 232c6-6 12-6 18 0" stroke-width="2.4" opacity=".7"/>
+  </g>
+
+  <path d="M-40 822C120 746 255 726 388 758c112 27 205 18 300-20 110-44 214-33 352 40v422H-40V822Z" fill="url(#bg-hill-far)" opacity=".9"/>
+  <path d="M-60 916c150-94 298-112 438-54 92 38 176 33 262-8 118-56 230-34 420 72v274H-60V916Z" fill="url(#bg-hill-mid)"/>
+  <path d="M-60 1030c152-70 302-76 450-18 102 40 188 34 274-4 118-52 222-28 396 62v130H-60V1030Z" fill="#0a4f4a" opacity=".75"/>
+
+  <g opacity=".55">
+    <circle cx="164" cy="452" r="9" fill="#fbbf24"/>
+    <circle cx="892" cy="422" r="6" fill="#f76f83"/>
+    <circle cx="842" cy="612" r="10" fill="#fff1c7" opacity=".8"/>
+    <circle cx="282" cy="694" r="5" fill="#fff8ef" opacity=".9"/>
+    <path d="M104 512c18-17 43-8 43 16 0 23-29 31-44 16-9-9-9-22 1-32Z" fill="#f76f83" opacity=".22" filter="url(#bg-soft)"/>
+  </g>
+
+  <rect width="1000" height="1200" filter="url(#bg-grain)" opacity=".6"/>
+</svg>

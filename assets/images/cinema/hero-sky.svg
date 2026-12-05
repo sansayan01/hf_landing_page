@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc">
+  <title id="title">A hopeful sunrise sky</title>
+  <desc id="desc">Soft dawn sky with a glowing sun, drifting clouds and layered teal hills.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#073f3b"/>
+      <stop offset=".28" stop-color="#11675f"/>
+      <stop offset=".56" stop-color="#4aa596"/>
+      <stop offset=".76" stop-color="#f2bd76"/>
+      <stop offset="1" stop-color="#ffe8c8"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0" stop-color="#fffbe0" stop-opacity=".98"/>
+      <stop offset=".25" stop-color="#ffe9a3" stop-opacity=".82"/>
+      <stop offset=".62" stop-color="#f7bd55" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f7bd55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farHill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ac8b8"/>
+      <stop offset="1" stop-color="#3b9688"/>
+    </linearGradient>
+    <linearGradient id="midHill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a9787"/>
+      <stop offset="1" stop-color="#0b625b"/>
+    </linearGradient>
+    <filter id="cloudBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .035"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1200" cy="306" r="340" fill="url(#sunGlow)"/>
+  <circle cx="1200" cy="306" r="142" fill="#ffe9a0"/>
+  <circle cx="1200" cy="306" r="116" fill="#fff7cf"/>
+  <g fill="#fff6e6" opacity=".36" filter="url(#cloudBlur)">
+    <ellipse cx="290" cy="240" rx="210" ry="52"/>
+    <ellipse cx="420" cy="210" rx="140" ry="38"/>
+    <ellipse cx="1410" cy="470" rx="230" ry="50" opacity=".8"/>
+    <ellipse cx="160" cy="520" rx="190" ry="42" opacity=".6"/>
+    <ellipse cx="1020" cy="580" rx="260" ry="42" opacity=".55"/>
+  </g>
+  <g fill="none" stroke="#fff8e8" stroke-linecap="round" opacity=".6">
+    <path d="M550 230c12-11 24-11 36 0M586 230c12-11 24-11 36 0" stroke-width="3.4"/>
+    <path d="M660 300c9-8 18-8 27 0M687 300c9-8 18-8 27 0" stroke-width="2.8" opacity=".8"/>
+    <path d="M1330 180c9-8 18-8 27 0M1357 180c9-8 18-8 27 0" stroke-width="2.8" opacity=".75"/>
+  </g>
+  <path d="M-60 730C140 630 320 610 480 660c160 50 284 36 420-22 150-64 300-52 760 90v272H-60V730Z" fill="url(#farHill)" opacity=".9"/>
+  <path d="M-60 846c200-106 392-118 566-54 136 50 252 38 366-16 162-76 332-48 788 86v138H-60V846Z" fill="url(#midHill)"/>
+  <path d="M-60 940c200-72 392-74 568-20 130 40 244 32 358-10 164-60 330-34 794 76v114H-60V940Z" fill="#084f49" opacity=".75"/>
+  <g opacity=".6" filter="url(#soft)">
+    <circle cx="330" cy="420" r="7" fill="#fbbf24"/>
+    <circle cx="1420" cy="590" r="8" fill="#f76f83"/>
+    <circle cx="740" cy="370" r="5" fill="#fff8ef"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".55"/>
+</svg>

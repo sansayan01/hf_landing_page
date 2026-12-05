@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-labelledby="title desc"><title id="title">A brighter horizon</title><desc id="desc">A child on a green hill flies a heart-shaped kite into a golden sunrise, a symbol of hope and recovery.</desc>
+  <title id="title">A hopeful sunrise sky</title>
+  <desc id="desc">Soft dawn sky with a glowing sun, drifting clouds and layered teal hills.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#073f3b"/>
+      <stop offset=".28" stop-color="#11675f"/>
+      <stop offset=".56" stop-color="#4aa596"/>
+      <stop offset=".76" stop-color="#f2bd76"/>
+      <stop offset="1" stop-color="#ffe8c8"/>
+    </linearGradient>
+    <radialGradient id="sunGlow">
+      <stop offset="0" stop-color="#fffbe0" stop-opacity=".98"/>
+      <stop offset=".25" stop-color="#ffe9a3" stop-opacity=".82"/>
+      <stop offset=".62" stop-color="#f7bd55" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f7bd55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farHill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7ac8b8"/>
+      <stop offset="1" stop-color="#3b9688"/>
+    </linearGradient>
+    <linearGradient id="midHill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a9787"/>
+      <stop offset="1" stop-color="#0b625b"/>
+    </linearGradient>
+    <filter id="cloudBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .035"/></feComponentTransfer></filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1200" cy="306" r="340" fill="url(#sunGlow)"/>
+  <circle cx="1200" cy="306" r="142" fill="#ffe9a0"/>
+  <circle cx="1200" cy="306" r="116" fill="#fff7cf"/>
+  <g fill="#fff6e6" opacity=".36" filter="url(#cloudBlur)">
+    <ellipse cx="290" cy="240" rx="210" ry="52"/>
+    <ellipse cx="420" cy="210" rx="140" ry="38"/>
+    <ellipse cx="1410" cy="470" rx="230" ry="50" opacity=".8"/>
+    <ellipse cx="160" cy="520" rx="190" ry="42" opacity=".6"/>
+    <ellipse cx="1020" cy="580" rx="260" ry="42" opacity=".55"/>
+  </g>
+  <g fill="none" stroke="#fff8e8" stroke-linecap="round" opacity=".6">
+    <path d="M550 230c12-11 24-11 36 0M586 230c12-11 24-11 36 0" stroke-width="3.4"/>
+    <path d="M660 300c9-8 18-8 27 0M687 300c9-8 18-8 27 0" stroke-width="2.8" opacity=".8"/>
+    <path d="M1330 180c9-8 18-8 27 0M1357 180c9-8 18-8 27 0" stroke-width="2.8" opacity=".75"/>
+  </g>
+  <path d="M-60 730C140 630 320 610 480 660c160 50 284 36 420-22 150-64 300-52 760 90v272H-60V730Z" fill="url(#farHill)" opacity=".9"/>
+  <path d="M-60 846c200-106 392-118 566-54 136 50 252 38 366-16 162-76 332-48 788 86v138H-60V846Z" fill="url(#midHill)"/>
+  <path d="M-60 940c200-72 392-74 568-20 130 40 244 32 358-10 164-60 330-34 794 76v114H-60V940Z" fill="#084f49" opacity=".75"/>
+  <g opacity=".6" filter="url(#soft)">
+    <circle cx="330" cy="420" r="7" fill="#fbbf24"/>
+    <circle cx="1420" cy="590" r="8" fill="#f76f83"/>
+    <circle cx="740" cy="370" r="5" fill="#fff8ef"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".55"/>
+
+  <title id="title">A dark green hill at sunrise</title>
+  <desc id="desc">A rolling foreground hill with soft grass gradients.</desc>
+  <defs>
+    <linearGradient id="hill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#159486"/>
+      <stop offset=".45" stop-color="#0f766e"/>
+      <stop offset="1" stop-color="#05433f"/>
+    </linearGradient>
+    <linearGradient id="hillLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7bd8c6" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#7bd8c6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hillShadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="24" stdDeviation="30" flood-color="#032f2c" flood-opacity=".35"/></filter>
+  </defs>
+  <path d="M-80 900c190-92 380-112 566-62 154 42 288 30 418-16 152-54 296-34 776 94v184H-80V900Z" fill="url(#hill)" filter="url(#hillShadow)"/>
+  <path d="M-80 900c190-92 380-112 566-62 154 42 288 30 418-16 152-54 296-34 776 94" fill="none" stroke="url(#hillLight)" stroke-width="10" stroke-linecap="round"/>
+  <path d="M-80 970c200-66 392-70 568-18 130 38 244 30 358-8 164-56 330-30 794 72v84H-80V970Z" fill="#053b37" opacity=".6"/>
+
+  <title id="title">A child standing on a hill</title>
+  <desc id="desc">A child seen from behind in a coral shirt, one hand raised to fly a kite.</desc>
+  <defs>
+    <linearGradient id="skin" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f2c7a5"/>
+      <stop offset=".65" stop-color="#d39270"/>
+      <stop offset="1" stop-color="#ad6e52"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9eac"/>
+      <stop offset="1" stop-color="#d94f68"/>
+    </linearGradient>
+    <linearGradient id="shorts" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#255a75"/>
+      <stop offset="1" stop-color="#0c2e43"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5a4033"/>
+      <stop offset="1" stop-color="#211611"/>
+    </linearGradient>
+    <linearGradient id="shoe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdfa"/>
+      <stop offset="1" stop-color="#e7d4bf"/>
+    </linearGradient>
+    <filter id="childShadow" x="-80%" y="-60%" width="260%" height="240%">
+      <feDropShadow dx="0" dy="22" stdDeviation="24" flood-color="#032f2c" flood-opacity=".42"/>
+    </filter>
+  </defs>
+  <ellipse cx="1090" cy="872" rx="112" ry="22" fill="#032f2c" opacity=".38"/>
+  <g filter="url(#childShadow)">
+    <path d="M1056 752v90" stroke="url(#skin)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M1120 752v90" stroke="url(#skin)" stroke-width="34" stroke-linecap="round"/>
+    <path d="M1034 836c16-7 34-5 48 5 9 7 6 19-5 22-16 4-36 3-50-3-10-4-8-18 8-24Z" fill="url(#shoe)"/>
+    <path d="M1124 836c15-8 32-8 46-2 11 5 11 17 2 22-11 4-28 5-42 2-11-2-12-15-6-22Z" fill="url(#shoe)"/>
+    <path d="M1032 690h110v70c0 19-15 32-34 32h-42c-19 0-34-13-34-32v-70Z" fill="url(#shorts)"/>
+    <path d="M1056 752h26l-2 22h-24zM1118 752h26l2 22h-26z" fill="#0a364e" opacity=".55"/>
+    <path d="M1028 588c0-28 23-50 51-50h14c28 0 51 22 51 50v103c0 17-13 30-30 30h-56c-17 0-30-13-30-30V588Z" fill="url(#shirt)"/>
+    <path d="M1050 570c22 12 50 15 76 8" fill="none" stroke="#fff8ef" stroke-width="5" stroke-linecap="round" opacity=".25"/>
+    <path d="M1048 646c20 10 44 10 66 0" fill="none" stroke="#b83c55" stroke-width="5" stroke-linecap="round" opacity=".42"/>
+    <path d="M1042 610c-22 24-34 48-38 76" fill="none" stroke="url(#shirt)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="1002" cy="700" r="16" fill="#b6785c"/>
+    <path d="M1132 608c18-22 36-42 54-60" fill="none" stroke="url(#shirt)" stroke-width="30" stroke-linecap="round"/>
+    <circle cx="1190" cy="544" r="16" fill="#b6785c"/>
+    <rect x="1066" y="532" width="36" height="44" rx="17" fill="#b6785c"/>
+    <ellipse cx="1086" cy="510" rx="54" ry="58" fill="url(#hair)"/>
+    <path d="M1034 516c-5-44 23-72 54-72 33 0 58 27 54 72-17-16-36-24-55-24-18 0-36 8-53 24Z" fill="#3b2a22" opacity=".8"/>
+    <circle cx="1128" cy="470" r="20" fill="#2a1c16"/>
+    <path d="M1042 486c17-18 41-25 65-19" fill="none" stroke="#6b4b39" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+    <path d="M1046 546c15 10 31 14 48 12" fill="none" stroke="#8f4f3c" stroke-width="4" stroke-linecap="round" opacity=".3"/>
+  </g>
+
+  <title id="title">A heart-shaped kite</title>
+  <desc id="desc">A coral heart-shaped kite with a golden ribbon tail, connected by a fine string to a child's hand.</desc>
+  <defs>
+    <linearGradient id="kite" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc0ca"/>
+      <stop offset=".45" stop-color="#f76f83"/>
+      <stop offset="1" stop-color="#c73f58"/>
+    </linearGradient>
+    <radialGradient id="kiteGlow">
+      <stop offset="0" stop-color="#f76f83" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#f76f83" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="kiteShadow" x="-80%" y="-80%" width="260%" height="260%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#7f2940" flood-opacity=".32"/>
+    </filter>
+    <filter id="kiteBlur" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <circle cx="1350" cy="250" r="200" fill="url(#kiteGlow)"/>
+  <path d="M1190 544C1244 470 1302 366 1346 296" fill="none" stroke="#fff8ef" stroke-width="3" stroke-linecap="round" opacity=".88"/>
+  <g transform="translate(1350 248) rotate(9)" filter="url(#kiteShadow)">
+    <path d="M0 112C-70 70-108 12-76-32-52-66-13-58 0-26 13-58 52-66 76-32 108 12 70 70 0 112Z" fill="url(#kite)"/>
+    <path d="M-48-2c15-18 34-27 54-30" fill="none" stroke="#fff3e7" stroke-width="5" stroke-linecap="round" opacity=".35"/>
+    <path d="M0 112c-17 48 23 62 3 98-15 28 18 43 4 72" fill="none" stroke="#fbbf24" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-8 148c-20-13-36 1-29 19 8 18 33 14 39-4 2-7-2-12-10-15Z" fill="#fbbf24"/>
+    <path d="M-6 222c-6 22 13 36 31 26 17-10 12-36-9-42-8-2-17 2-22 16Z" fill="#f76f83"/>
+    <path d="M0 290c-20-9-34 4-26 21 9 17 33 13 39-5 2-7-3-12-13-16Z" fill="#fbbf24"/>
+  </g>
+  <g filter="url(#kiteBlur)" opacity=".85">
+    <circle cx="1250" cy="300" r="6" fill="#fff8ef"/>
+    <circle cx="1450" cy="400" r="5" fill="#fbbf24"/>
+  </g>
+
+  <title id="title">Foreground meadow flowers</title>
+  <desc id="desc">Dark grass and colourful wildflowers framing the foreground of a hopeful landscape.</desc>
+  <defs>
+    <linearGradient id="grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a5a54"/>
+      <stop offset="1" stop-color="#032f2c"/>
+    </linearGradient>
+    <filter id="grassShadow" x="-30%" y="-50%" width="160%" height="200%"><feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#021f1d" flood-opacity=".5"/></filter>
+    <filter id="bokeh" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <path d="M-80 942c190-66 382-72 568-22 134 36 248 30 362-8 164-54 330-28 790 74v114H-80V942Z" fill="url(#grass)" filter="url(#grassShadow)"/>
+  <g fill="#043c38">
+    <path d="M130 968c-38-32-48-80-8-114 17 38 28 76 8 114Z"/>
+    <path d="M154 966c-10-50 20-92 66-96 3 47-19 85-66 96Z"/>
+    <path d="M370 978c-32-26-40-66-6-94 15 31 24 62 6 94Z"/>
+    <path d="M392 978c-7-40 18-74 54-76 2 38-16 67-54 76Z"/>
+    <path d="M1230 962c-34-28-42-70-6-98 15 32 24 66 6 98Z"/>
+    <path d="M1252 962c-6-42 19-77 56-78 2 40-18 70-56 78Z"/>
+    <path d="M1450 948c-28-24-34-60-4-84 13 27 20 56 4 84Z"/>
+    <path d="M1470 948c-4-36 17-66 48-68 2 34-16 60-48 68Z"/>
+  </g>
+  <g>
+    <g transform="translate(240 918)">
+      <path d="M0 66V20" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 20C-26 12-32-8-18-22 0-38 14-27 0 20Z" fill="#fbbf24"/>
+      <path d="M0 20C26 12 32-8 18-22 0-38-14-27 0 20Z" fill="#ffd35e"/>
+      <circle cx="0" cy="20" r="7" fill="#a85e12"/>
+    </g>
+    <g transform="translate(1390 928) scale(1.05)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#f76f83"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#ff9caa"/>
+      <circle cx="0" cy="16" r="7" fill="#8f3247"/>
+    </g>
+    <g transform="translate(520 964) scale(.8)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#fff8ef"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#fff1c7"/>
+      <circle cx="0" cy="16" r="7" fill="#fbbf24"/>
+    </g>
+    <g transform="translate(1080 960) scale(.75)">
+      <path d="M0 58V16" stroke="#0a5f58" stroke-width="6" stroke-linecap="round"/>
+      <path d="M0 16C-24 8-30-10-16-24 0-40 13-27 0 16Z" fill="#fbbf24"/>
+      <path d="M0 16C24 8 30-10 16-24 0-40-13-27 0 16Z" fill="#ffd35e"/>
+      <circle cx="0" cy="16" r="7" fill="#a85e12"/>
+    </g>
+  </g>
+  <g filter="url(#bokeh)" opacity=".8">
+    <circle cx="740" cy="870" r="6" fill="#fbbf24"/>
+    <circle cx="920" cy="920" r="5" fill="#fff8ef"/>
+    <circle cx="1180" cy="850" r="7" fill="#f76f83"/>
+    <circle cx="360" cy="880" r="5" fill="#fff1c7"/>
+  </g>
+</svg>

@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" width="1000" height="1200" role="img" aria-labelledby="title desc">
+  <title id="title">Foreground wildflowers and grass</title>
+  <desc id="desc">Foreground layer of a hopeful landscape: dark grass, wildflowers, glowing fireflies and a soft leaf branch in the corner.</desc>
+  <defs>
+    <linearGradient id="fg-grass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a4f4a"/>
+      <stop offset="1" stop-color="#042f2c"/>
+    </linearGradient>
+    <linearGradient id="fg-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a8b7f"/>
+      <stop offset="1" stop-color="#07534e"/>
+    </linearGradient>
+    <filter id="fg-blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="fg-glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="fg-shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#031f1d" flood-opacity=".4"/>
+    </filter>
+    <filter id="fg-grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 .03"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <path d="M-40 1102c130-42 264-50 404-20 108 23 194 18 282-8 120-36 220-20 394 56v130H-40v-158Z" fill="url(#fg-grass)" filter="url(#fg-shadow)"/>
+
+  <g fill="#063c38">
+    <path d="M92 1100c-34-30-44-72-8-104 15 34 26 68 8 104Z"/>
+    <path d="M112 1098c-8-46 18-84 60-88 3 42-17 78-60 88Z"/>
+    <path d="M286 1112c-28-24-35-58-5-84 13 27 21 55 5 84Z"/>
+    <path d="M304 1112c-4-36 17-66 49-68 1 33-15 60-49 68Z"/>
+    <path d="M802 1104c-30-26-38-64-6-92 14 30 23 61 6 92Z"/>
+    <path d="M822 1102c-5-40 18-73 54-76 2 37-16 67-54 76Z"/>
+    <path d="M914 1094c-22-20-28-48-4-70 11 23 18 46 4 70Z"/>
+  </g>
+
+  <g filter="url(#fg-glow)">
+    <g transform="translate(196 1050)">
+      <path d="M0 48V8" stroke="#0a5f58" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 8C-22 2-27-15-14-26 0-38 12-25 0 8Z" fill="#fbbf24"/>
+      <path d="M0 8C22 2 27-15 14-26 0-38-12-25 0 8Z" fill="#ffd35e"/>
+      <circle cx="0" cy="8" r="6" fill="#b06a16"/>
+    </g>
+    <g transform="translate(744 1070) scale(.9)">
+      <path d="M0 44V6" stroke="#0a5f58" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 6C-20 0-25-15-13-25 0-36 11-24 0 6Z" fill="#f76f83"/>
+      <path d="M0 6C20 0 25-15 13-25 0-36-11-24 0 6Z" fill="#ff9caa"/>
+      <circle cx="0" cy="6" r="5" fill="#8f3247"/>
+    </g>
+    <g transform="translate(884 1038) scale(.72)">
+      <path d="M0 44V6" stroke="#0a5f58" stroke-width="5" stroke-linecap="round"/>
+      <path d="M0 6C-20 0-25-15-13-25 0-36 11-24 0 6Z" fill="#fff8ef"/>
+      <path d="M0 6C20 0 25-15 13-25 0-36-11-24 0 6Z" fill="#fff1c7"/>
+      <circle cx="0" cy="6" r="5" fill="#fbbf24"/>
+    </g>
+  </g>
+
+  <g filter="url(#fg-blur)" opacity=".85">
+    <circle cx="318" cy="1018" r="6" fill="#fbbf24"/>
+    <circle cx="604" cy="1088" r="5" fill="#fff1c7"/>
+    <circle cx="684" cy="1012" r="4" fill="#f76f83"/>
+    <circle cx="870" cy="978" r="5" fill="#fbbf24"/>
+    <circle cx="126" cy="962" r="4" fill="#fff8ef"/>
+  </g>
+
+  <rect width="1000" height="1200" filter="url(#fg-grain)" opacity=".5"/>
+</svg>

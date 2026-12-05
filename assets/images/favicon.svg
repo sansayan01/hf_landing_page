@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Humanity Foundation">
+  <rect width="64" height="64" rx="18" fill="#0F766E"/>
+  <path d="M32 49.5c-1.4 0-2.8-.5-3.9-1.5C20.2 40.4 16 36.5 16 31.1c0-4.4 3.4-7.9 7.6-7.9 2.8 0 5.7 1.5 7.2 3.9 1.6-2.4 4.4-3.9 7.2-3.9 4.2 0 7.6 3.5 7.6 7.9 0 5.4-4.2 9.3-12.2 16.9-1.1 1-2.5 1.5-3.9 1.5Z" fill="#F76F83"/>
+  <path d="M30.5 23.2h3v4.2h4.2v3h-4.2v4.2h-3v-4.2h-4.2v-3h4.2z" fill="#FFF8EF"/>
+</svg>
