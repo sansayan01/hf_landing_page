@@ -2957,8 +2957,8 @@ a.contact-card:hover {
   .preview-bar {
     gap: 7px;
     padding-inline: 14px;
-    font-size: 0.58rem;
-    letter-spacing: 0.055em;
+    font-size: 0.62rem;
+    letter-spacing: 0.05em;
   }
 
   .preview-separator,
@@ -2967,8 +2967,8 @@ a.contact-card:hover {
   .nav-wrap { min-height: 70px; }
   .brand-mark { width: 42px; height: 42px; border-radius: 13px; }
   .brand-name { font-size: 1.1rem; }
-  .brand-place { font-size: 0.55rem; }
-  .nav-toggle { width: 42px; height: 42px; border-radius: 12px; }
+  .brand-place { font-size: 0.62rem; }
+  .nav-toggle { width: 44px; height: 44px; border-radius: 12px; }
 
   .hero { padding-top: 25px; }
   .hero h1 { font-size: clamp(2.8rem, 13vw, 4.2rem); }
@@ -3013,10 +3013,20 @@ a.contact-card:hover {
 
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .footer-brand { grid-column: auto; }
-  .footer-brand p { max-width: none; }
+  .footer-brand p { max-width: none; font-size: 0.84rem; line-height: 1.75; }
   .site-footer { padding-top: 48px; }
-  .footer-bottom { display: block; }
-  .footer-legal { justify-content: flex-start; margin-top: 10px; }
+  .footer-links { gap: 2px; }
+  .footer-links a {
+    display: flex;
+    align-items: center;
+    min-height: 38px;
+    font-size: 0.84rem;
+  }
+  .footer-contact li { font-size: 0.8rem; line-height: 1.65; }
+  .footer-placeholder { font-size: 0.62rem; }
+  .footer-bottom { display: block; font-size: 0.68rem; line-height: 1.8; }
+  .footer-legal { justify-content: flex-start; margin-top: 10px; gap: 12px; }
+  .footer-legal a { display: inline-flex; align-items: center; min-height: 32px; }
   .footer-wordmark { margin-top: 40px; font-size: 3.4rem; }
 
   .page-hero { padding-top: 38px; }
@@ -3032,9 +3042,11 @@ a.contact-card:hover {
   .gallery-item:nth-child(5) { aspect-ratio: 1.15; }
 
   .contact-card { padding: 18px; }
+  .contact-card .placeholder-label { font-size: 0.62rem; }
+  .policy-meta { font-size: 0.72rem; }
   .contact-map { min-height: 270px; }
   .contact-map svg.map-art { min-height: 270px; }
-  .map-caption { display: block; font-size: 0.58rem; }
+  .map-caption { display: block; font-size: 0.64rem; }
 
   .amount-grid { grid-template-columns: 1fr 1fr; }
   .donation-card { padding: 22px; }
@@ -3051,6 +3063,22 @@ a.contact-card:hover {
   .accent-card strong { font-size: 1.2rem; }
 
   .prose h2 { margin-top: 36px; }
+}
+
+/* Very small phones: keep the brand lockup and menu button on one row. */
+@media (max-width: 380px) {
+  .preview-bar {
+    gap: 6px;
+    padding-inline: 12px;
+    font-size: 0.6rem;
+    letter-spacing: 0.045em;
+  }
+
+  .nav-wrap { gap: 12px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 40px; height: 40px; border-radius: 12px; }
+  .brand-name { font-size: 1.04rem; }
+  .brand-place { font-size: 0.6rem; letter-spacing: 0.12em; }
 }
 
 @media (prefers-reduced-motion: reduce) {

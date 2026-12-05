@@ -12,8 +12,36 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_IN">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/cinema.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=portrait-13">
+  <link rel="stylesheet" href="assets/css/cinema.css?v=portrait-13">
+  <noscript>
+    <style>
+      .hero-scroll { height: auto; }
+      .cinema-hero { position: relative; height: auto; min-height: 0; display: block; }
+      .cinema-hero__sticky { position: relative; top: auto; height: auto; min-height: 0; display: block; }
+      .cinema-hero__scene { position: relative; height: 62svh; min-height: 300px; }
+      .cinema-hero__content { position: relative; inset: auto; display: block; padding: 40px 20px 56px; }
+      .cinema-hero__beats { display: flex; flex-direction: column; gap: 44px; max-width: 640px; }
+      .hero-beat, .cinema-hero__cta { position: relative; grid-area: auto; opacity: 1; transform: none; }
+      .hero-beat > *, .cinema-hero__cta > * { opacity: 1; transform: none; }
+      .cinema-hero__rail, .cinema-hero__meta, .cinema-hero__scroll-cue { display: none; }
+      .hero-beat[aria-hidden], .cinema-hero__cta[aria-hidden] { display: block; }
+      .cinema-hero__video, .cinema-hero__fallback { top: 0; height: 100%; }
+      .site-header { background: rgba(255, 248, 239, 0.96); border-color: var(--line); }
+      .reel__scroll { height: auto; }
+      .reel__sticky { position: relative; top: auto; height: auto; overflow: visible; }
+      .reel__track { display: block; width: 100%; height: auto; transform: none !important; }
+      .reel__ui, .reel__sticky::before, .reel__sticky::after { display: none; }
+      .reel-panel { flex: 0 0 auto; width: 100%; height: auto; padding: 56px 20px; flex-direction: column; align-items: stretch; gap: 22px; overflow: visible; }
+      .reel-panel + .reel-panel { border-top: 1px solid rgba(255, 248, 239, 0.1); }
+      .reel-panel__media, .reel-panel__copy { flex: 0 0 auto; width: 100%; }
+      .reel-panel--ask { position: relative; padding: 64px 20px; }
+      .reel-panel--ask__inner { display: block; }
+      .reel-panel--ask .reel-panel__copy { position: relative; z-index: 2; }
+      .reel-panel__rupee { position: absolute; z-index: 1; top: -12px; right: 6px; font-size: 9rem; color: rgba(255, 242, 200, 0.16); }
+      .reel-cards { grid-template-columns: 1fr; gap: 12px; }
+    </style>
+  </noscript>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -56,6 +84,7 @@
 <div class="hero-scroll" data-hero-scroll>
   <section class="cinema-hero" data-cinema-hero aria-label="A mother's hope, told in one continuous shot">
     <div class="cinema-hero__scene">
+      <div class="cinema-hero__wash" aria-hidden="true"></div>
       <video class="cinema-hero__video" data-hero-video muted playsinline preload="auto"
              poster="assets/video/hero-poster.webp"
              aria-label="Illustrated story: a mother's tear falls onto her child's drawing and becomes a sunlit meadow where the child flies a kite.">
@@ -106,8 +135,14 @@
       </div>
     </div>
 
+    <div class="cinema-hero__rail" aria-hidden="true">
+      <span class="cinema-hero__rail-fill" data-hero-rail></span>
+    </div>
     <span class="cinema-hero__scroll-cue" aria-hidden="true">Scroll to begin</span>
-    <span class="cinema-hero__plate" aria-hidden="true">Plate I · A mother's tear</span>
+    <div class="cinema-hero__meta" aria-hidden="true">
+      <span class="cinema-hero__count" data-hero-count>01 / 05</span>
+      <span class="cinema-hero__plate" data-hero-plate>Plate I · A mother's tear</span>
+    </div>
   </section>
 </div>
 
@@ -115,7 +150,7 @@
       <h2 class="visually-hidden" id="story-title">A story in six moments</h2>
       <div class="reel__scroll" data-reel-scroll>
         <div class="reel__sticky">
-          <div class="reel__track" data-reel-track>
+          <div class="reel__track" data-reel-track tabindex="0" role="region" aria-label="Story panels">
 
             <article class="reel-panel reel-panel--ask" data-panel="0">
               <div class="reel-panel--ask__inner">
@@ -202,6 +237,7 @@
 
           <div class="reel__ui">
             <span class="reel__running">Humanity Foundation · Field notes</span>
+            <span class="reel__swipe" aria-hidden="true">Swipe to explore <span aria-hidden="true">→</span></span>
             <div class="reel__counter" data-reel-counter>01 / 06</div>
             <div class="reel__dots" aria-label="Story panels">
               <button type="button" data-reel-dot="0" aria-label="Go to The ask" aria-current="true"></button>
@@ -432,7 +468,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js" defer></script>
-  <script src="assets/js/cinema.js" defer></script>
+  <script src="assets/js/main.js?v=portrait-13" defer></script>
+  <script src="assets/js/cinema.js?v=portrait-13" defer></script>
 </body>
 </html>
